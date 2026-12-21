@@ -44,7 +44,7 @@ sections:
       title: 새 소식
       subtitle:
       text:
-      count: 5
+      count: 3
       filters:
         author: ''
         category: ''
